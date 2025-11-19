@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\HelloController;
 
 /*
 |--------------------------------------------------------------------------
@@ -22,3 +23,4 @@ Route::get('/', function () {
 //    return view('home.index');
 //});
 Route::get('/home', [HomeController::class, 'index']);
+Route::get('hello/{home?}', [HomeController::class, 'index'])->name('hello.index');
