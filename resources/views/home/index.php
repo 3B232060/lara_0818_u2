@@ -5,6 +5,7 @@
         <title>Title</title>
     </head>
     <body>
-        lara_0818_u2
+        <h2>lara_0818_u2</h2>
+        <p>將路由改成 HomeController 控制並回傳 view</p>
     </body>
 </html>
